@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+        .box{
+            background-color: #3498db;
+            color: white;
+            border:  solid 5px black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 200px;
+            height: 150px;
+            margin: 30px;
+            padding: 20px;
+        }
+        .container{
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap
+        }
+        .box11 {
+            background-color: #e74c3c;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        .box22 {
+            background-color: #27ae60;
+        }
+        .box33 {
+            background-color: #3498db;
+        }
+        .box11, .box22, .box33{
+            color: white;
+            width: 100px;
+            display: flex;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .grid-container{
+            gap: 15px;
+            display: grid;
+            grid-template-columns: 1fr 5fr;
+            padding: 20px;
+            
+        }
+        .cell{
+            height: 120px;
+            width: 120px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .cell1{
+            background-color: #e74c3c;
+        }
+        .cell2{
+            background-color: #27ae60;
+        }
+        .cell3{
+            background-color: #3498db;
+        }
+        .cell4{
+            background-color: #f39c12;
+        }
+
+        .container-level3{
+            display: flex;
+            flex-direction: column;
+            font-weight: bold;
+            align-items: center;
+            border: 2px solid black;
+
+        }
+        .item{
+            color: white;
+            width: 150px;
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 20px;
+            border: 2px solid black;
+
+        }
+        .item1{
+            background-color: #3498db
+        }
+        .item2{
+            background-color: #2980b9;
+            position: absolute;
+            top: 30px;
+           
+        }
+        .item3{
+            background-color: #1f4e79;
+        }
+        .grid-layout{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            height: 300px;
+            gap: 10px;
+
+        }
+        .header{
+            grid-column: 1 / -1;
+            background-color: #34495e;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .sidebar{
+            grid-row: 2 / 4;
+            grid-column: 1 / 2;
+            background-color: #e74c3c;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .content{
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .content1{
+            background-color: #27ae68
+        }
+        .content2{
+            background-color: #3498db;
+        }
+        .content3{
+            background-color: #9b59b6;
+        }
+        .content4{
+            background-color: #f39c12 ;
+        }
+        .absolute-box{
+            position: absolute;
+            top: 50px;
+            right: 10px;
+            background-color: lightgreen;
+            padding: 10px;
+            z-index: 1; /* agar berada di atas elemen lain */
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        .parent-relative{
+            position: relative;
+            background-color: lightcoral;
+            padding: 20px;
+        }
+        .child-absolute {
+            position: absolute;
+            bottom: 10px;
+            left: 250px;
+            background-color: lightgoldenrodyellow;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        Hello world 
+    </div>
+
+    <div class="container">
+        <div class="box11">Box 1</div>
+        <div class="box22">Box 2</div>
+        <div class="box33">Box 3</div>
+    </div>
+
+    <div class="grid-container">
+        <div class="cell cell1">cell 1</div>
+        <div class="cell cell2">cell 2</div>
+        <div class="cell cell3">cell 3</div>
+        <div class="cell cell4">cell 4</div>
+    </div>
+
+    <div class="container-level3">
+        <div class="item item1">Item 1</div>
+        <div class="item item2">Item 2</div>
+        <div class="item item3">Item 3</div>
+    </div>
+
+    <div class="grid-layout">
+        <div class="header">Header</div>
+        <div class="sidebar">Sidebar</div>
+        <div class="content content1">Content 1</div>
+        <div class="content content2">Content 2</div>
+        <div class="content content3">Content 3</div>
+        <div class="content content4">Content 4</div>
+    </div>
+
+    <div class="absolute-box">
+        <a href="dastyn_beruk.jpg"> adalah box absolute.</a>
+    </div>
+
+    <div class="parent-relative">
+        parent Relative
+        <div class="child-absolute">Child Absolute</div>
+    </div>
+
+    
+</body>
+</html>

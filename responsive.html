@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: lightblue;
+            font-family: Arial, Helvetica, sans-serif;
+            border: 1px solid black;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 1fr; /* satu kolom untuk mobile */
+            gap: 10px;
+            padding: 10px;
+            
+        }
+        /* media Query untuk layar tabel dan desktop */
+        @media screen and (min-width: 768px) {
+            body{
+                background-color: lightgreen; /* warna latar belakang berubah */
+            }
+        
+        .container{
+            grid-template-columns: 1fr 1fr; /* dua kolom untuk tabel ke atas */
+            
+        }
+       }
+        /*media Query untuk layar desktop besar */
+        @media  screen and (min-width: 968px) {
+            body{
+                background-color: lightcoral; /*Warna latar belakang berubah lagi */
+            }
+        
+        .container{
+            grid-template-columns: 1fr 2fr 1fr; /*Tiga kolom untuk desktop besar */
+        }
+      }
+   
+    </style>
+</head>
+<body>
+    <div class="container"></div>
+    <div class="container"></div>
+    <div class="container"></div>
+</body>
+</html>

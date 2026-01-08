@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .scroll-container{
+            height: 150px; /* batasi tinggi untuk memicu scroll */
+            overflow-y: scroll; /* aktifkan scrolling vertikal */
+            border: 1px solid #ccc;
+            padding: 10px;
+            background-color: #f9f9f9;
+        }
+        .sticky-title{
+            position: sticky;
+            top: 0; /* lengket di bagian atas container saat scroll */
+            background-color: #007bff;
+            color: white;
+            padding: 10px;
+            margin: -10px -10px 10px -10px; /*menutupi padding container */
+            z-index: 10;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="scroll-container">
+        <h2 class="sticky-title">Judul Bagian yang lengket</h2>
+        <p>paragraf pertama dari konten.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deserunt praesentium debitis sit voluptas saepe necessitatibus temporibus odit id molestias. Repellat eaque minima totam at in placeat porro qui eum rerum.</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam aliquid sunt nam deleniti ab ducimus accusamus non eum rerum excepturi ipsa in iure, autem cupiditate delectus numquam pariatur aperiam enim.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut atque quaerat hic vero corporis nostrum eaque ratione aliquam modi accusamus impedit nulla repudiandae facere voluptatum earum nobis, veniam dolorum repellendus.</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulir pendaftaran anggota</title> 
+    <link rel="stylesheet" href="style_registrasi.css">
+</head>
+<body> 
+    <div id="container-from"> 
+        <h1 class="judul-utama">Daftar angota komunitas coding</h1>
+        <p class="descripsi-from">isi data diri anda untuk bergabung!</p> 
+ 
+        <from action="#" method="post"> 
+            <lable for="nama_lengkap">nama lengkap: </lable> 
+            <input type="text" name="nama_lengkap" id="nama_lengkap" placeholder="masukan nama anda"> <br> 
+            <lable for="email">email:</lable>
+             <input type="email" name="email" id="email" placeholder="masukan email anda"> <br>
+             <lable for="password">kata sandi</lable> 
+             <input type="password" name="pw" id="password" placeholder="ulangi kata"> <br>
+              <lable for=" ulangpw">ulangi kata sandi</lable> 
+              <input type="password" name="upw" id="ulangpw" placeholder="ulangi kata sandi"> <br> 
+              <lable for="tgllhr">tanggal lahir: </lable> 
+              <input type="date"  name="tgl_lhr" id="tgllhr" placeholder=""><br> 
+              <lable for="notlp">no telpon: </lable> 
+              <input type="number" name="no_tlp" id="notlp" placeholder="masukan nomor telefon (0 diganti 62)"> <br>
+              <lable for="jk">jenis kelmin</lable>
+              <input type="radio" name="Jk" id="laki" value="laki"><lable for="laki">laki-laki</lable> 
+              <input type="radio" name="Jk" id="wanita" value="wanita"><lable for="wanita">perempuan</lable><br> 
+              <lable for="minat">minat coding: </lable> 
+              <input type="checkbox" name="minat" id="data" value="data_science"><lable for="data">Data Science</lable><BR>
+              <lable for="asal">asal sekolah: </lable> 
+              <select name="asal_sekolah" id="asal"> 
+                <option value="Tingkat">SMA</option>" 
+                <OPTION VALUE="Tingkat">SMK</OPTION> 
+                <OPTION VALUE="Tingkat">MAN</OPTION>
+              </select><BR> 
+                 <LABLE FOR="PESAN">PESAN/MOTIVASI SINGKAT</LABLE><BR> 
+                    <TEXTAREA NAME="PESAN" ID="PESAN" COLS="50" ROWS="5"></TEXTAREA><BR> 
+                         
+
+
+            <button type="sumbit" class="btn-sumbit">kirim pendaftaran</button> 
+            </from> 
+            </div> 
+            <div id="contact-from-selection"> 
+            </div> 
+   
+</body>
+</html>

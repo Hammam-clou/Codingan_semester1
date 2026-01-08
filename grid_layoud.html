@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .grid-container{
+        display: grid;
+        grid-template-columns: 1fr 3fr; 
+        grid-template-rows: auto 1fr auto; /* baris: header, konten,footer */
+        gap: 20px; /* jarak antar elemen grid */
+        width: 100%;
+        max-width: 960px;
+        margin: 0 auto;
+       }
+       header{ /*header */
+        grid-column: 1 / -1;
+        background-color: #e9ecef;
+        padding: 15px;
+        border-radius: 5px;
+        text-align: center;/* membentang dari kolom pertama sampai terakhir */
+       }
+       footer{ /* Footer */
+        grid-column: 1 / -1; /* membentuk dari kolom pertama sampai terakhir */
+       }
+       .grid-item {
+        background-color: #e9ecef;
+        padding: 15px;
+        border-radius: 5px;
+        text-align: center;
+       }
+       a{
+        text-decoration: none;
+        color: black ;
+       }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <header>header</header>
+        <div class="grid-item">Sidebar</div>
+        <div class="grid-item">Main content</div>
+        <footer class="grid-item"><a href="dastyn_beruk.jpg">Footer</footer>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat Absensi</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f1f5f9;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .table thead {
+            background: #e2e8f0;
+        }
+
+        .table th {
+            padding: 12px;
+            font-size: 14px;
+            color: #333;
+            text-align: left;
+        }
+
+        .table td {
+            padding: 12px;
+            font-size: 14px;
+            border-bottom: 1px solid #e5e7eb;
+            color: #444;
+        }
+
+        .status {
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            color: white;
+        }
+
+        .masuk {
+            background: #22c55e;
+        }
+
+        .pulang {
+            background: #3b82f6;
+        }
+
+        .terlambat {
+            background: #ef4444;
+        }
+
+        .filter-box {
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        select {
+            padding: 8px 10px;
+            border-radius: 8px;
+            border: 1px solid #d1d5db;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+        <h2>Riwayat Absensi</h2>
+        <p class="subtitle">Lihat data kehadiran Anda</p>
+
+        <div class="filter-box">
+            <select>
+                <option>Semua Bulan</option>
+                <option>Januari 2025</option>
+                <option>Desember 2024</option>
+            </select>
+
+            <select>
+                <option>Semua Status</option>
+                <option>Masuk</option>
+                <option>Pulang</option>
+                <option>Terlambat</option>
+            </select>
+        </div>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Tanggal</th>
+                    <th>Jam</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>12 Jan 2025</td>
+                    <td>08:10</td>
+                    <td><span class="status masuk">Masuk</span></td>
+                </tr>
+
+                <tr>
+                    <td>12 Jan 2025</td>
+                    <td>16:10</td>
+                    <td><span class="status pulang">Pulang</span></td>
+                </tr>
+
+                <tr>
+                    <td>11 Jan 2025</td>
+                    <td>08:25</td>
+                    <td><span class="status terlambat">Terlambat</span></td>
+                </tr>
+
+                <tr>
+                    <td>11 Jan 2025</td>
+                    <td>16:02</td>
+                    <td><span class="status pulang">Pulang</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</body>
+</html>

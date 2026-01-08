@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekap Bulanan Siswa</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #eef3ff;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+        }
+
+        h2 {
+            text-align: center;
+            color: #1e3a8a;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .student-info {
+            background: #f1f5ff;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            border-left: 5px solid #1e3a8a;
+        }
+
+        .student-info p {
+            font-size: 14px;
+            margin-bottom: 5px;
+            color: #444;
+        }
+
+        .filter {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .filter select {
+            padding: 8px 12px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            font-size: 14px;
+        }
+
+        .summary {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .box {
+            background: #f8fafc;
+            padding: 18px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            text-align: center;
+        }
+
+        .box h3 {
+            font-size: 20px;
+            color: #1e3a8a;
+        }
+
+        .box p {
+            font-size: 13px;
+            color: #555;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th {
+            padding: 12px;
+            background: #dbeafe;
+            text-align: left;
+            font-size: 14px;
+            color: #1e3a8a;
+        }
+
+        td {
+            padding: 12px;
+            font-size: 14px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .status {
+            padding: 6px 10px;
+            font-size: 12px;
+            border-radius: 6px;
+            color: white;
+        }
+
+        .hadir { background: #22c55e; }
+        .izin { background: #3b82f6; }
+        .sakit { background: #f59e0b; }
+        .alpha { background: #ef4444; }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Rekap Bulanan Absensi</h2>
+        <p class="subtitle">Data kehadiran siswa dalam satu bulan</p>
+
+        <!-- Info Siswa -->
+        <div class="student-info">
+            <p><strong>Nama :</strong> Bintang hammam</p>
+            <p><strong>Kelas :</strong> X rpl</p>
+            <p><strong>NIS :</strong>2001200917082009</p>
+        </div>
+
+        <!-- Pilihan Bulan -->
+        <div class="filter">
+            <select>
+                <option>Januari 2026</option>
+                <option>Desember 2025</option>
+                <option>November 2025</option>
+            </select>
+        </div>
+
+        <!-- Kotak Ringkasan -->
+        <div class="summary">
+            <div class="box">
+                <h3>18</h3>
+                <p>Hadir</p>
+            </div>
+            <div class="box">
+                <h3>2</h3>
+                <p>Izin</p>
+            </div>
+            <div class="box">
+                <h3>1</h3>
+                <p>Sakit</p>
+            </div>
+            <div class="box">
+                <h3>3</h3>
+                <p>Alpha</p>
+            </div>
+        </div>
+
+        <!-- Tabel Rekap -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Tanggal</th>
+                    <th>Masuk</th>
+                    <th>Pulang</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>12 Jan 2025</td>
+                    <td>07:05</td>
+                    <td>13:15</td>
+                    <td><span class="status hadir">Hadir</span></td>
+                </tr>
+
+                <tr>
+                    <td>11 Jan 2025</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td><span class="status sakit">Sakit</span></td>
+                </tr>
+
+                <tr>
+                    <td>10 Jan 2025</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td><span class="status alpha">Alpha</span></td>
+                </tr>
+
+                <tr>
+                    <td>09 Jan 2025</td>
+                    <td>07:12</td>
+                    <td>13:00</td>
+                    <td><span class="status izin">Izin</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</body>
+</html>

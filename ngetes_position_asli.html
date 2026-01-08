@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        html, body{
+            font-family: arial;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color:  #2980b9;
+            padding: 20px 10px;
+            color: white;   
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .logo img{
+            height: 2rem;
+        }
+        nav a{
+            text-decoration: none;
+            color: white;
+        }
+        nav{
+            display: flex;
+            gap: 10px;
+        }
+        main{
+            display: grid;
+            grid-template-columns: 1fr 4fr;
+            gap: 10px;
+            margin: 10px 0;
+            position: relative;
+            top: 70px;
+            padding-bottom: 70px;
+            flex: 1;
+        }
+        .sidebar{
+            background-color: rgb(217, 231, 243);
+            margin: auto;
+            padding: 10px;
+            position: sticky;
+            top: 70px;
+            max-height: 200px;
+        }
+        button{
+            display: flex;
+            width: 100%;
+            background-color: violet;
+            border: none;
+            margin: 5px 0;
+            border-radius: 2px;
+            justify-content: center;
+            color: white;
+            padding: 5px;
+        }
+        .produk{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px,1fr));
+            gap: 15px;
+            padding: 2px;
+        }
+        .box-produk{
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(227, 237, 245);
+            padding: 5px;
+            gap: 5px;
+            border-radius: 5px;
+            box-shadow: 0px 1px 5px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        .diskon{
+            position: absolute;
+            right: 0;
+            top: 0;
+            background-color: red;
+            padding: 2px 10px;
+        }
+        .box-produk img{
+            width: 90px;
+            height: 100px;
+        }
+        footer{
+            background-color: #2980b9;
+            padding: 10px;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="dastyn_beruk.jpg" alt="">
+            <h2>E-commerce</h2>
+        </div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="sidebar">
+            <h3>Kategori</h3>
+            <button>baju</button>
+            <button>Tas</button>
+            <button>Sepatu</button>
+        </section>
+        <section class="produk">
+            <div class="box-produk"><img src="dastyn_beruk.jpg" alt="">
+                <hr>
+                <h4>Beruk </h4>
+                <h5>Rp. 1.000</h5>
+                <h6>stok: 1</h6>
+                <div class="diskon">99%</div>
+            </div>
+
+            <div class="box-produk"><img src="dastyn_brbrpatapim.jpg" alt="">
+                <hr>
+                <h4>br br patapim</h4>
+                <h5>Rp. 100.000</h5>
+                <h6>stok: 5</h6>
+                <div class="diskon">5%</div>
+            </div>
+
+            <div class="box-produk"><img src="wahyu_ceo.jpg" alt="">
+                <hr>
+                <h4>ceo limited</h4>
+                <h5>Rp. 999.999</h5>
+                <h6>stok: 1</h6>
+                <div class="diskon">1%</div>
+            </div>
+
+            <div class="box-produk"><img src="wleeeee_dastyn.jpg" alt="">
+                <hr>
+                <h4>Beruk melet</h4>
+                <h5>Rp. 20.000</h5>
+                <h6>stok: 10</h6>
+                <div class="diskon">5%</div>
+            </div>
+
+            <div class="box-produk"><img src="ngakak_dastyn.jpg" alt="">
+                <hr>
+                <h4>Beruk ngakak</h4>
+                <h5>Rp. 90.000</h5>
+                <h6>stok: 12</h6>
+                <div class="diskon">5%</div>
+            </div>
+
+            <div class="box-produk"><img src="soiye.jpg" alt="">
+                <hr>
+                <h4>beruk selfie</h4>
+                <h5>Rp. 500</h5>
+                <h6>stok: 7</h6>
+                <div class="diskon">10%</div>
+            </div>
+
+              <div class="box-produk"><img src="wahyu_batuk.jpg" alt="">
+                <hr>
+                <h4>beruk batuk</h4>
+                <h5>Rp. 50.000</h5>
+                <h6>stok: 12</h6>
+                <div class="diskon">5%</div>
+            </div>
+
+              <div class="box-produk"><img src="decul_beruk.jpg" alt="">
+                <hr>
+                <h4>wujud aseli decul</h4>
+                <h5>Rp. 5.000.000</h5>
+                <h6>stok: 0</h6>
+                <div class="diskon">0,1%</div>
+            </div>
+
+              <div class="box-produk"><img src="beruk_batik.jpg" alt="">
+                <hr>
+                <h4>beruk senyum</h4>
+                <h5>Rp. 75.000</h5>
+                <h6>stok: 110</h6>
+                <div class="diskon">25%</div>
+            </div>
+
+              <div class="box-produk"><img src="orang_ganteng.jpg" alt="">
+                <hr>
+                <h4>Orang ganteng</h4>
+                <h5>∞</h5>
+                <h6>stok: 1</h6>
+                
+            </div>
+
+              <div class="box-produk"><img src="#" alt="">
+                <hr>
+                <h4>Laptop</h4>
+                <h5>Rp. 12.000</h5>
+                <h6>stok: 10</h6>
+                <div class="diskon">5%</div>
+            </div>
+
+              <div class="box-produk"><img src="#" alt="">
+                <hr>
+                <h4>Laptop</h4>
+                <h5>Rp. 12.000</h5>
+                <h6>stok: 10</h6>
+                <div class="diskon">5%</div>
+            </div>
+
+        </section>
+    </main>
+    <footer>
+        &copy; Bintang Hammam, 2025
+    </footer>
+</body>
+</html>

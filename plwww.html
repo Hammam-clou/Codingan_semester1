@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Aplikasi Absensi</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background: #f2f2f2;
+            color: #333;
+        }
+
+        header {
+            background: #2F80ED;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+
+        header h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .menu-item {
+            background: white;
+            padding: 25px 10px;
+            text-align: center;
+            border-radius: 15px;
+            text-decoration: none;
+            color: #333;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: 0.2s;
+        }
+
+        .menu-item:hover {
+            transform: scale(1.05);
+            background: #eaf2ff;
+        }
+
+        .icon {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            margin-top: 10px;
+            text-align: center;
+            padding: 10px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Absensi siswa siswi</h1>
+        <p>Halo,Bintang H💗</p>
+    </header>
+
+    <section class="menu-container">
+        <a href="#" class="menu-item">
+            <div class="icon">📍</div>
+            <span>Absen Masuk</span>
+        </a>
+
+        <a href="#" class="menu-item">
+            <div class="icon">🏁</div>
+            <span>Absen Pulang</span>
+        </a>
+
+        <a href="#" class="menu-item">
+            <div class="icon">📅</div>
+            <span>Riwayat Absensi</span>
+        </a>
+
+        <a href="#" class="menu-item">
+            <div class="icon">📊</div>
+            <span>Rekap Bulanan</span>
+        </a>
+
+        <a href="#" class="menu-item">
+            <div class="icon">📝</div>
+            <span>Izin & Cuti</span>
+        </a>
+
+        <a href="#" class="menu-item">
+            <div class="icon">⚙️</div>
+            <span>Pengaturan</span>
+        </a>
+    </section>
+
+    <footer>
+        <p>2025</p>
+    </footer>
+
+</body>
+</html>
